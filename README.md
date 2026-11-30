@@ -1,7 +1,5 @@
 # Dự báo phụ tải điện quốc gia Pháp theo giờ cho ngày kế tiếp
 
-Bài tập lớn môn **Lập trình cho Khoa học dữ liệu và AI**: một pipeline hoàn chỉnh từ dữ liệu thô đến mô hình đã đánh giá, làm bằng cả Classic Machine Learning và Deep Learning, có fine-tuning và giải thích mô hình.
-
 ## Bài toán
 
 Mỗi ngày lúc 23:00 UTC (0 giờ ở Pháp vào mùa đông), dự báo 24 giá trị phụ tải điện theo giờ của ngày kế tiếp. Mô hình chỉ được dùng phụ tải thực đo đến hết giờ liền trước thời điểm ra dự báo, cùng với lịch và thời tiết của ngày cần dự báo.
