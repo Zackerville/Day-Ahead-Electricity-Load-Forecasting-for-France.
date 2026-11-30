@@ -1,0 +1,6 @@
+nhóm đặc trưng,số đặc trưng,MAE Ridge (MW),MAE LightGBM (MW)
+calendar,13,4343.18317193916,3911.448110658473
+calendar + holiday,21,4188.367419801053,3683.6630739709053
+calendar + holiday + lag,29,1702.3636689312732,1553.5871296907178
+calendar + holiday + lag + origin,35,1335.6824849886589,1214.4239935654368
+calendar + holiday + lag + origin + weather,48,1190.6241169531534,986.9091513326365

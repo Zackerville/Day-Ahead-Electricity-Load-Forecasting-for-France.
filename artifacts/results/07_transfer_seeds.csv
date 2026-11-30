@@ -1,0 +1,3 @@
+,MAE từng seed: trung bình,MAE từng seed: độ lệch chuẩn,MAE khi trung bình các seed,epoch tốt nhất (từng seed)
+gru,612.2001546223959,57.309805114546194,582.1966834746734,"46, 12, 48"
+gru_ft,552.4706013997396,10.127016664013635,533.8523882649554,"30, 20, 20"

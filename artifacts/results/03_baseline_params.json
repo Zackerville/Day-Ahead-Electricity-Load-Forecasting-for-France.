@@ -1,0 +1,8 @@
+{
+  "holt_winters": {
+    "alpha": 0.1,
+    "delta": 0.15,
+    "omega": 0.5
+  },
+  "mase_scale": 3064.4644295302014
+}

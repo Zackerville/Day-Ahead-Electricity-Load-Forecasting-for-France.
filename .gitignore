@@ -1,0 +1,77 @@
+# ----- Tài liệu làm việc nội bộ, không nộp -----
+CLAUDE.md
+MILESTONE.md
+.claude/
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ----- Jupyter -----
+.ipynb_checkpoints/
+
+# ----- Dữ liệu -----
+# File gốc OPSD khoảng 364 MB, tải lại bằng code. data/processed/ nhỏ nên được commit.
+# Hai dòng "!" bỏ quy tắc "data/" có thể nằm trong gitignore chung của máy.
+!data/
+!data/processed/
+data/raw/
+
+# ----- Kết quả thực nghiệm -----
+# artifacts/results/ (bảng kết quả, tham số tốt nhất) và artifacts/figures/ được commit.
+# Phần nặng và sinh lại được bằng cách chạy pipeline thì không.
+artifacts/models/
+artifacts/predictions/
+artifacts/cache/
+*.pt
+*.pth
+*.ckpt
+catboost_info/
+lightning_logs/
+optuna*.db
+
+# ----- LaTeX (file trung gian; giữ lại .tex, .bib và PDF) -----
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
+_minted*/
+
+# ----- Báo cáo, slide, video demo: nộp riêng, không đưa lên git -----
+docs/
+
+# ----- Gói nộp bài -----
+/*.zip
+
+# ----- Hệ điều hành và trình soạn thảo -----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ----- Bí mật -----
+.env

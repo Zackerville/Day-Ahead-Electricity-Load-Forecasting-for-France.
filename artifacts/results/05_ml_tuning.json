@@ -1,0 +1,89 @@
+{
+  "ridge": {
+    "default_cv_mae": 687.5261919890766,
+    "default_fold_mae": [
+      717.8707780401261,
+      667.172942537567,
+      699.4249823090911,
+      665.6360650695221
+    ],
+    "best_cv_mae": 683.8240051056516,
+    "params": {
+      "alpha": 0.01422194087535256
+    },
+    "n_trials": 15,
+    "n_pruned": 4,
+    "tuning_seconds": 10.076402500038967
+  },
+  "rf": {
+    "default_cv_mae": 1207.1651729007503,
+    "default_fold_mae": [
+      1451.3165082309297,
+      1081.3320798366979,
+      1347.2298985239852,
+      948.7822050113895
+    ],
+    "default_diff_cv_mae": 774.990983288178,
+    "best_cv_mae": 752.5373502550169,
+    "params": {
+      "target": "diff",
+      "max_depth": 29,
+      "min_samples_leaf": 1,
+      "max_features": 0.772944102828766
+    },
+    "n_trials": 10,
+    "n_pruned": 3,
+    "tuning_seconds": 129.82472810009494
+  },
+  "xgb": {
+    "default_cv_mae": 1075.4637893072002,
+    "default_fold_mae": [
+      1363.9144370036806,
+      924.8219422452654,
+      1175.1537865219962,
+      837.9649914578588
+    ],
+    "default_diff_cv_mae": 727.1061455639492,
+    "best_cv_mae": 644.0458304507836,
+    "params": {
+      "target": "diff",
+      "n_estimators": 2700,
+      "learning_rate": 0.021010217189776633,
+      "max_depth": 6,
+      "min_child_weight": 7.347422631900666,
+      "subsample": 0.6778803842969227,
+      "colsample_bytree": 0.7313511574802495,
+      "reg_lambda": 12.03834915629818
+    },
+    "n_trials": 30,
+    "n_pruned": 2,
+    "tuning_seconds": 515.5374103998765
+  },
+  "lgbm": {
+    "default_cv_mae": 1015.8940224471644,
+    "default_fold_mae": [
+      1217.1474868749071,
+      873.3127948628262,
+      1137.6033371066485,
+      835.5124709442754
+    ],
+    "default_diff_cv_mae": 727.7147855392482,
+    "best_cv_mae": 650.6674910041528,
+    "params": {
+      "target": "diff",
+      "n_estimators": 2000,
+      "learning_rate": 0.020764039773128774,
+      "num_leaves": 34,
+      "min_child_samples": 17,
+      "subsample": 0.6945636517020831,
+      "colsample_bytree": 0.4979919327861603,
+      "reg_lambda": 0.06302987411815207,
+      "objective": "l2"
+    },
+    "n_trials": 40,
+    "n_pruned": 13,
+    "tuning_seconds": 344.6685868999921,
+    "random_cv_mae": 658.0389972645324,
+    "random_seconds": 400.2317923998926
+  }
+}

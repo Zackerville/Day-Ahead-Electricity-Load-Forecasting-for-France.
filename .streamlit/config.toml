@@ -1,0 +1,10 @@
+# Cấu hình cho trang demo (streamlit run app.py).
+
+[server]
+# Chỉ nghe trên chính máy này. Mặc định Streamlit mở cổng cho cả mạng nội bộ,
+# khiến tường lửa và phần mềm diệt virus cảnh báo; trang demo không cần điều đó.
+address = "localhost"
+
+[browser]
+# Không gửi số liệu sử dụng về máy chủ của Streamlit.
+gatherUsageStats = false

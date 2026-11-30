@@ -1,0 +1,8 @@
+biến thể,MAE validation (MW),epoch tốt nhất,số epoch đã chạy,giây
+"Cơ sở: MAE, giảm lr khi chững, học phần hiệu chỉnh, cắt gradient",660.9021606445312,32,38,29.79037529998459
+Đổi hàm mất mát sang MSE,665.8963012695312,32,38,29.050626799929887
+Đổi hàm mất mát sang Huber,658.43408203125,30,36,29.255300200078636
+Giữ learning rate cố định,690.4483642578125,30,36,32.309137100121006
+"Dự báo trực tiếp, không học phần hiệu chỉnh",623.7161254882812,23,29,26.911789000034332
+Không cắt gradient,662.7925415039062,27,33,29.548322400078177
+Không dropout,671.758544921875,17,23,20.695603700121865
